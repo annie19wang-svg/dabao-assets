@@ -20,6 +20,6 @@
 | 尼爾斯（Nils） | [nils/](nils/) |
 | 傅德正 | [dezheng/](dezheng/) |
 | 儲君臨 | [junlin/](junlin/) |
-| 花慕武 | [muwu/](muwu/) |
+| 花慕武 | [flower/](flower/) |
 
 資料夾與素材使用英文小寫命名，以便在卿卿我我 HTML 中引用穩定的 HTTPS 路徑。各角色資料夾內的 README 標示對應角色。已使用的圖片路徑應盡量維持不變。
